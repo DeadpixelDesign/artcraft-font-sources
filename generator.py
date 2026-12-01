@@ -251,6 +251,50 @@ def build_repo_family(source: dict, repo_info: dict) -> tuple[list[dict], str] |
     return result, revision
 
 
+def build_google_mirror_family(source: dict, slug: str) -> tuple[list[dict], str] | None:
+    """Collect a League family from Google's public OFL mirror when its foundry repo has sources only."""
+    revision = repo_revision("google", "fonts", "main")
+    directory = f"ofl/{slug}"
+    entries = github_json(f"https://api.github.com/repos/google/fonts/contents/{directory}?ref=main")
+    if not isinstance(entries, list):
+        return None
+    license_entry = next((x for x in entries if x.get("type") == "file" and Path(x["name"]).name.lower() in {"ofl.txt", "license.txt", "license"}), None)
+    if not license_entry:
+        print(f"League mirror {slug}: no license file")
+        return None
+    license_path = f"{directory}/{license_entry['name']}"
+    license_bytes = request(raw_url("google/fonts", revision, license_path))
+    license_id = normalize_license(license_bytes)
+    if license_id not in ALLOW:
+        print(f"League mirror {slug}: unverified or non-redistributable license")
+        return None
+    families: dict[str, dict] = {}
+    for item in entries:
+        if item.get("type") != "file" or Path(item["name"]).suffix.lower() not in {".ttf", ".otf", ".ttc"}:
+            continue
+        path = f"{directory}/{item['name']}"
+        try:
+            data = request(raw_url("google/fonts", revision, path))
+        except Exception as exc:
+            print(f"skip League mirror font {path}: {exc}")
+            continue
+        parsed = parse_font(data, path)
+        if not parsed:
+            continue
+        file_record, family_name, _subfamily, scripts, extra = parsed
+        file_record["repo"] = "google/fonts"
+        file_record["ref"] = revision
+        details = json.loads(extra)
+        category = details["category"]
+        tag = {"SANS_SERIF": "Sans", "SERIF": "Serif", "DISPLAY": "Display"}.get(category, "Display")
+        family = families.setdefault(family_name, {"family": family_name, "source": source["id"], "designer": details["designer"] or "The League of Moveable Type", "categories": [category], "subsets": [], "languages": [], "scripts": [], "license": license_id,
+            "license_file": {"path": license_path, "size": len(license_bytes), "sha256": sha(license_bytes), "repo": "google/fonts", "ref": revision}, "repo": "google/fonts", "ref": revision, "tags": [tag],
+            "copyright": " ".join(license_bytes.decode("utf-8", "replace").splitlines()[:3]).strip(), "reserved_names": license_names(license_bytes), "sample_script": scripts[0] if scripts else "Latn", "files": []})
+        family["files"].append(file_record)
+        family["scripts"] = sorted(set(family["scripts"]) | set(scripts))
+    return sorted(families.values(), key=lambda f: f["family"].casefold()), revision
+
+
 def github_foundry(source: dict) -> tuple[list[dict], list[str]]:
     repos = matching_repos(source["org"], int(source.get("repo_limit", 60)))
     families: list[dict] = []
@@ -263,15 +307,25 @@ def github_foundry(source: dict) -> tuple[list[dict], list[str]]:
             if rows:
                 families.extend(rows)
                 revisions.append(f"{info['name']}:{revision}")
+    for slug in source.get("google_fonts_slugs", []):
+        try:
+            built = build_google_mirror_family(source, slug)
+        except Exception as exc:
+            print(f"skip Google Fonts mirror {slug}: {exc}")
+            built = None
+        if built:
+            rows, revision = built
+            families.extend(rows)
+            revisions.append(f"google/fonts/{slug}:{revision}")
     return unique_families(families), revisions
 
 
 def fontshare_adapter(source: dict) -> tuple[list[dict], list[str]]:
-    """Discover the catalog, but only admit OFL families with a verifiable upstream repo.
+    """Index Fontshare entries marked OFL using their linked upstream repositories.
 
-    Fontshare's API is a catalog/web delivery endpoint. Its proprietary FFL fonts cannot be
-    redistributed. The current API does not consistently identify a source repository or expose
-    desktop font binaries, so a family is accepted only when that provenance is explicit.
+    Fontshare's API serves webfont binaries, but OFL entries include upstream GitHub project links.
+    We fetch installable TTF/OTF files and license files from those repositories. ITF FFL entries
+    are intentionally excluded because their license does not permit redistribution.
     """
     try:
         catalog = json_request("https://api.fontshare.com/v2/fonts")
@@ -279,15 +333,51 @@ def fontshare_adapter(source: dict) -> tuple[list[dict], list[str]]:
         raise RuntimeError(f"Fontshare catalog unavailable: {exc}") from exc
     if isinstance(catalog, dict):
         catalog = catalog.get("fonts", catalog.get("data", []))
-    open_families = [f for f in (catalog if isinstance(catalog, list) else []) if str(f.get("license_type", f.get("license", ""))).lower() in {"sil_ofl", "ofl", "ofl-1.1"}]
+    rows = catalog if isinstance(catalog, list) else []
+    open_families = [f for f in rows if str(f.get("license_type", f.get("license", ""))).lower() in {"sil_ofl", "ofl", "ofl-1.1"}]
     print(f"Fontshare: API reports {len(open_families)} OFL entries; FFL/proprietary entries excluded")
-    print("Fontshare: skipping OFL entries without an explicit upstream Git repository and font binaries")
-    return [], []
+    families: list[dict] = []
+    revisions: list[str] = []
+    seen_repos: set[str] = set()
+    for entry in open_families:
+        story = str(entry.get("story") or "")
+        match = re.search(r"https?://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", story)
+        if not match:
+            print(f"Fontshare: skip {entry.get('name', entry.get('slug', '?'))}: no explicit GitHub source")
+            continue
+        org, repo = match.group(1), match.group(2).removesuffix(".git")
+        repo_key = f"{org}/{repo}"
+        if repo_key in seen_repos:
+            continue
+        seen_repos.add(repo_key)
+        try:
+            info = github_json(f"https://api.github.com/repos/{org}/{repo}")
+            built = build_repo_family(source, info)
+        except Exception as exc:
+            print(f"Fontshare: skip {entry.get('name', repo)} ({repo_key}): {exc}")
+            continue
+        if not built:
+            continue
+        source_families, revision = built
+        wanted = str(entry.get("name", "")).casefold().strip()
+        matched = [f for f in source_families if f["family"].casefold().strip() == wanted]
+        if not matched:
+            matched = source_families[:1] if len(source_families) == 1 else []
+        if matched:
+            families.extend(matched)
+            revisions.append(f"{repo_key}:{revision}")
+    return unique_families(families), revisions
 
 
 def google_index_adapter(source: dict) -> tuple[dict, list[str]]:
     index = json.loads(request("https://raw.githubusercontent.com/aiongg/craft-font-index/main/indexes/google-fonts.json"))
     index["source_info"]["curated"] = True
+    before = len(index.get("families", []))
+    index["families"] = [f for f in index.get("families", [])
+                          if f.get("license") in ALLOW and isinstance(f.get("license_file"), dict)]
+    removed = before - len(index["families"])
+    if removed:
+        print(f"Google Fonts: excluded {removed} upstream records without an explicit allowed license file")
     # Publish a single stable URL per font; this is the source the validator checks.
     index["source_info"]["file_urls"] = ["https://raw.githubusercontent.com/{repo}/{ref}/{path}"]
     # Keep upstream byte-accurate file records and provenance. This is the upstream maintained
