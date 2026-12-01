@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "version": "1.2",
+  "indexes": [
+    {
+      "source": "fontshare",
+      "name": "Fontshare Open Source",
+      "curated": true,
+      "path": "indexes/fontshare.json",
+      "size": 453124,
+      "sha256": "685f976e7d956d7be2e9e2a79c5983ecfe3e80f7836c033a6515ea60d4144fd9",
+      "gz_path": "indexes/fontshare.json.gz",
+      "gz_size": 52727,
+      "gz_sha256": "2dbb3d86a4b1ee9e875a833f0f00f7d1abccf7d84cd25ab5a39c0b5aa0d1e4c9",
+      "commit": "d0cf157d2fab53b03b087cf737cf5f6828d58f3f",
+      "families": 27,
+      "files": 824
+    },
+    {
+      "source": "google/fonts",
+      "name": "Google Fonts",
+      "curated": true,
+      "path": "indexes/google-fonts.json",
+      "size": 13191861,
+      "sha256": "c5b9644aadada06b323acccda8bf7473227d9a00eed6f599c39c26c143656885",
+      "gz_path": "indexes/google-fonts.json.gz",
+      "gz_size": 911200,
+      "gz_sha256": "d16c3026d0625dc8de83f29f2b0d51c257690d2271110407d72610ec9b01dd04",
+      "commit": "45e3d5269e4a17d823f6d84470bc084dc5ae46f6",
+      "families": 2028,
+      "files": 3758
+    },
+    {
+      "source": "league-of-moveable-type",
+      "name": "The League of Moveable Type",
+      "curated": true,
+      "path": "indexes/league-of-moveable-type.json",
+      "size": 5203,
+      "sha256": "400eca67a48ecbc4102606b1bb71d18081900d3acc7cbfea33d2df0b28162db6",
+      "gz_path": "indexes/league-of-moveable-type.json.gz",
+      "gz_size": 1193,
+      "gz_sha256": "362a15e7bb90ea9cc6ebd844eebeb1b763c165f5b15b39b06dd474476063914a",
+      "commit": "e77e0e86aac80bea351edebffa735d9775bcb591",
+      "families": 2,
+      "files": 2
+    },
+    {
+      "source": "sil-fonts",
+      "name": "SIL Fonts",
+      "curated": true,
+      "path": "indexes/sil-fonts.json",
+      "size": 265066,
+      "sha256": "4e5d31a3cbbfb927683554867ab17facedbcb33e9050d4e34d3467966701c935",
+      "gz_path": "indexes/sil-fonts.json.gz",
+      "gz_size": 33315,
+      "gz_sha256": "2f6520baccc3dee5e948e3d9ce5f7848925a51affce1bb1ebda0310a8811b684",
+      "commit": "c770ecb93da362259853c5b8ef65f797df80b021",
+      "families": 67,
+      "files": 439
+    },
+    {
+      "source": "velvetyne",
+      "name": "Velvetyne Type Foundry",
+      "curated": true,
+      "path": "indexes/velvetyne.json",
+      "size": 20503,
+      "sha256": "7596879925daa6dc67e6550c2a3a0911dadb4ffc30d916c97549b443aa04d3b8",
+      "gz_path": "indexes/velvetyne.json.gz",
+      "gz_size": 3102,
+      "gz_sha256": "e7b8c5f993486add5a6cc6f25ecf92a86c3fc5762da8734e80ca7d3479c58422",
+      "commit": "3670f4c5c3db416fc6ec9d39ee33bb069f1596ad",
+      "families": 9,
+      "files": 24
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "schema": 1,
+  "version": "1.2",
+  "source": "velvetyne",
+  "commit": "3670f4c5c3db416fc6ec9d39ee33bb069f1596ad",
+  "source_info": {
+    "id": "velvetyne",
+    "name": "Velvetyne Type Foundry",
+    "homepage": "https://velvetyne.fr/",
+    "curated": true,
+    "file_urls": [
+      "https://raw.githubusercontent.com/{repo}/{ref}/{path}"
+    ]
+  },
+  "languages": [],
+  "scripts": [
+    {
+      "id": "Grek",
+      "name": "Greek"
+    },
+    {
+      "id": "Latn",
+      "name": "Latin"
+    }
+  ],
+  "samples": {},
+  "families": [
+    {
+      "family": "Boeticher",
+      "source": "velvetyne",
+      "designer": "velvetyne",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/Boeticher",
+        "ref": "57388369a5a1e2554a93dff872d2c50a62f36bc5"
+      },
+      "repo": "velvetyne/Boeticher",
+      "ref": "57388369a5a1e2554a93dff872d2c50a62f36bc5",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "fonts/Boeticher_Desktop_OTF/Boeticher-Roman.otf",
+          "size": 11680,
+          "sha256": "505cebe4b27f39239eeb556a66dc54198297587c12099d10bae3402f79938cd2",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Boeticher-Regular"
+          ],
+          "repo": "velvetyne/Boeticher",
+          "ref": "57388369a5a1e2554a93dff872d2c50a62f36bc5"
+        },
+        {
+          "path": "fonts/Boeticher_Web/boeticher-romanwebfont.ttf",
+          "size": 25420,
+          "sha256": "8025076ef8c3460f8bb8493655fc8ea89ee8b49f7ad4d3b4ee3e109651212703",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Boeticher-Regular"
+          ],
+          "repo": "velvetyne/Boeticher",
+          "ref": "57388369a5a1e2554a93dff872d2c50a62f36bc5"
+        }
+      ]
+    },
+    {
+      "family": "Daubenton",
+      "source": "velvetyne",
+      "designer": "Olivier Dolbeau",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/Daubenton",
+        "ref": "71206c4d747b9d37db7b942deff8ed5e54b2f617"
+      },
+      "repo": "velvetyne/Daubenton",
+      "ref": "71206c4d747b9d37db7b942deff8ed5e54b2f617",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "documentation/specimen/Document fonts/Daubenton.ttf",
+          "size": 40984,
+          "sha256": "2efa0bd743ea5ca582d2b432c589d54b9c459d2d62147f0d08cc4dc681ee97c1",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Daubenton"
+          ],
+          "repo": "velvetyne/Daubenton",
+          "ref": "71206c4d747b9d37db7b942deff8ed5e54b2f617"
+        },
+        {
+          "path": "fonts/Daubenton.otf",
+          "size": 22152,
+          "sha256": "7afe8d3edea3c54ceb37afb2ad0f4d601cb3bbcda1b8d21d331024689323a222",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Daubenton"
+          ],
+          "repo": "velvetyne/Daubenton",
+          "ref": "71206c4d747b9d37db7b942deff8ed5e54b2f617"
+        },
+        {
+          "path": "fonts/Daubenton.ttf",
+          "size": 40984,
+          "sha256": "2efa0bd743ea5ca582d2b432c589d54b9c459d2d62147f0d08cc4dc681ee97c1",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Daubenton"
+          ],
+          "repo": "velvetyne/Daubenton",
+          "ref": "71206c4d747b9d37db7b942deff8ed5e54b2f617"
+        },
+        {
+          "path": "fonts/webfonts/daubentonwebfont.ttf",
+          "size": 31320,
+          "sha256": "875ecc9c03ddfd066cfeef4f6ec772ae87d33af812d3400bb7d68fa19bd7062e",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Daubenton"
+          ],
+          "repo": "velvetyne/Daubenton",
+          "ref": "71206c4d747b9d37db7b942deff8ed5e54b2f617"
+        }
+      ]
+    },
+    {
+      "family": "Format_1452",
+      "source": "velvetyne",
+      "designer": "velvetyne",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/Format_1452",
+        "ref": "2ec54c3e070225266956ed1406e5e089d3c49fe8"
+      },
+      "repo": "velvetyne/Format_1452",
+      "ref": "2ec54c3e070225266956ed1406e5e089d3c49fe8",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "fonts/format_1452_Desktop_OTF/Format_1452.otf",
+          "size": 69968,
+          "sha256": "2dc54152c44374ad933c4cbfbb40ae46ce46e5f33ba587de9456ea8a8a34622b",
+          "style": "normal",
+          "weight": 500,
+          "axes": [],
+          "postscript": [
+            "Format_1452"
+          ],
+          "repo": "velvetyne/Format_1452",
+          "ref": "2ec54c3e070225266956ed1406e5e089d3c49fe8"
+        }
+      ]
+    },
+    {
+      "family": "Resistance",
+      "source": "velvetyne",
+      "designer": "Velvetyne Type Foundry",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/resistance-generale",
+        "ref": "b45a061aa8e7f1fdd783fc3170438bf7238ca656"
+      },
+      "repo": "velvetyne/resistance-generale",
+      "ref": "b45a061aa8e7f1fdd783fc3170438bf7238ca656",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "fonts/Resistance générale.otf",
+          "size": 15872,
+          "sha256": "e18d057db6e92a242b633b35956770389b05d3ce79faeeaeb628c556836a0bdf",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Resistance-Regular"
+          ],
+          "repo": "velvetyne/resistance-generale",
+          "ref": "b45a061aa8e7f1fdd783fc3170438bf7238ca656"
+        },
+        {
+          "path": "fonts/webfonts/resistance_generale-webfont.ttf",
+          "size": 25760,
+          "sha256": "4a87c98a3649bb11458d5a4be34e43a10b230171591b4fa2a0e39456d03572f3",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Resistance-Regular"
+          ],
+          "repo": "velvetyne/resistance-generale",
+          "ref": "b45a061aa8e7f1fdd783fc3170438bf7238ca656"
+        }
+      ]
+    },
+    {
+      "family": "Saintjean",
+      "source": "velvetyne",
+      "designer": "Collective",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/saintjean",
+        "ref": "a5c7a35d478db8da7ecec2085fb47879383708d5"
+      },
+      "repo": "velvetyne/saintjean",
+      "ref": "a5c7a35d478db8da7ecec2085fb47879383708d5",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "fonts/saintjean_Desktop_OTF/Saintjean-Regular.otf",
+          "size": 149904,
+          "sha256": "541d83749adce8838b881e56e6329b078c5bd4194c1b909e0e0cf92629f36b5f",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Saintjean-Regular"
+          ],
+          "repo": "velvetyne/saintjean",
+          "ref": "a5c7a35d478db8da7ecec2085fb47879383708d5"
+        }
+      ]
+    },
+    {
+      "family": "Sporting Grotesque",
+      "source": "velvetyne",
+      "designer": "Lucas LE BIHAN",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Grek",
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4504,
+        "sha256": "1e9e59efac76fab65ff029db1a5e8729e1bed75371c9b36222b25928ab1db096",
+        "repo": "velvetyne/Sporting-Grotesque",
+        "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+      },
+      "repo": "velvetyne/Sporting-Grotesque",
+      "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "Copyright (c) 2016-2021 Lucas Le Bihan (http://bretagnebretagne.fr/), with Reserved Font Names \"Sporting Grotesque\".",
+      "reserved_names": [
+        "Sporting Grotesque"
+      ],
+      "sample_script": "Grek",
+      "files": [
+        {
+          "path": "fonts/SportingGrotesque-Bold.otf",
+          "size": 30068,
+          "sha256": "89062bda689cd1e1c2a564baeca6713106a8235d205f9f196a9ab05916bd0309",
+          "style": "normal",
+          "weight": 700,
+          "axes": [],
+          "postscript": [
+            "SportingGrotesque-Bold"
+          ],
+          "repo": "velvetyne/Sporting-Grotesque",
+          "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+        },
+        {
+          "path": "fonts/SportingGrotesque-Regular.otf",
+          "size": 28764,
+          "sha256": "59ea725ea45c16574bbcbb47f106c8392e347c9b810b745f01a1a419cee0a4c3",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "SportingGrotesque-Regular"
+          ],
+          "repo": "velvetyne/Sporting-Grotesque",
+          "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+        },
+        {
+          "path": "webfonts/Bold/Sporting_Grotesque-Bold_web.otf",
+          "size": 43124,
+          "sha256": "8f0da30c47ca1ac0af7968b87964802f8a8270c65bd231b0670816954ae500cd",
+          "style": "normal",
+          "weight": 700,
+          "axes": [],
+          "postscript": [
+            "SportingGrotesque-Bold"
+          ],
+          "repo": "velvetyne/Sporting-Grotesque",
+          "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+        },
+        {
+          "path": "webfonts/Bold/Sporting_Grotesque-Bold_web.ttf",
+          "size": 62392,
+          "sha256": "ef8ad47085b1791f8fd9c3e3d119da98d75d80a1f8b39e0076a0f18fa6b9a164",
+          "style": "normal",
+          "weight": 700,
+          "axes": [],
+          "postscript": [
+            "SportingGrotesque-Bold"
+          ],
+          "repo": "velvetyne/Sporting-Grotesque",
+          "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+        },
+        {
+          "path": "webfonts/Regular/Sporting_Grotesque-Regular_web.otf",
+          "size": 42124,
+          "sha256": "398f634fe4b74ba152c5dfb3525b5735841d8b788493e79287bac689556518f6",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "SportingGrotesque-Regular"
+          ],
+          "repo": "velvetyne/Sporting-Grotesque",
+          "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+        },
+        {
+          "path": "webfonts/Regular/Sporting_Grotesque-Regular_web.ttf",
+          "size": 52960,
+          "sha256": "a00fe63528103605c1f6fe4827e5fbcb51593f8163440b90ad7d361d4b21a29a",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "SportingGrotesque-Regular"
+          ],
+          "repo": "velvetyne/Sporting-Grotesque",
+          "ref": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c"
+        }
+      ]
+    },
+    {
+      "family": "Trickster",
+      "source": "velvetyne",
+      "designer": "Jean-Baptiste Morizot",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/Trickster",
+        "ref": "751b1fa5fd5293614d0eb4df4962ec195fa243ab"
+      },
+      "repo": "velvetyne/Trickster",
+      "ref": "751b1fa5fd5293614d0eb4df4962ec195fa243ab",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "fonts/Trickster-Reg.otf",
+          "size": 58524,
+          "sha256": "c28b8fbf3b5fa2d587526be3ac20899ee404de51544d1cd58c8986f7d2f75a7b",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Trickster-Regular"
+          ],
+          "repo": "velvetyne/Trickster",
+          "ref": "751b1fa5fd5293614d0eb4df4962ec195fa243ab"
+        },
+        {
+          "path": "fonts/Trickster-Reg.ttf",
+          "size": 76968,
+          "sha256": "39f93ce2b34de5b800daeab0e6460cdd7340d0636e8474a0a3d79e803287105b",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Trickster-Regular"
+          ],
+          "repo": "velvetyne/Trickster",
+          "ref": "751b1fa5fd5293614d0eb4df4962ec195fa243ab"
+        }
+      ]
+    },
+    {
+      "family": "Typefesse",
+      "source": "velvetyne",
+      "designer": "Océane Juvin",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/Typefesse",
+        "ref": "3a1d99ace34398547315e55dafb7263310148350"
+      },
+      "repo": "velvetyne/Typefesse",
+      "ref": "3a1d99ace34398547315e55dafb7263310148350",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "Fonts/1-otf/Typefesse_Claire-Obscure.otf",
+          "size": 38772,
+          "sha256": "a36b2a8e57522dabebb61eb878fb3d02fd2e9a094e0acb2f1ea9bbd7f709a796",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Typefesse-Claire-Obscure"
+          ],
+          "repo": "velvetyne/Typefesse",
+          "ref": "3a1d99ace34398547315e55dafb7263310148350"
+        },
+        {
+          "path": "Fonts/1-otf/Typefesse_Pleine.otf",
+          "size": 24204,
+          "sha256": "8d6b58ba0866e8b6391ca73d544d0fa0ee30acc414e226da942af21590bd3ea4",
+          "style": "normal",
+          "weight": 400,
+          "axes": [],
+          "postscript": [
+            "Typefesse-Pleine"
+          ],
+          "repo": "velvetyne/Typefesse",
+          "ref": "3a1d99ace34398547315e55dafb7263310148350"
+        }
+      ]
+    },
+    {
+      "family": "VTF Victorianna",
+      "source": "velvetyne",
+      "designer": "Sébastien Hayez",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "LICENSE.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c",
+        "repo": "velvetyne/Victorianna",
+        "ref": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed"
+      },
+      "repo": "velvetyne/Victorianna",
+      "ref": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+      "reserved_names": [
+        "` refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin talic.otf",
+          "size": 23588,
+          "sha256": "33eb31d67939dc5fb27acb4e826942b3d5bd6e38470ca779cb4eca28d310b4d4",
+          "style": "italic",
+          "weight": 200,
+          "axes": [],
+          "postscript": [
+            "VTF_VictoriannaThin_italic"
+          ],
+          "repo": "velvetyne/Victorianna",
+          "ref": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed"
+        },
+        {
+          "path": "fonts/VictoriannaThin_Desktop_OTF/VTF victorianna thin.otf",
+          "size": 68092,
+          "sha256": "99cab7834b99d8ab438cd37f0130da67f946260fb4c93eec2237eb2f9e30bfb7",
+          "style": "normal",
+          "weight": 200,
+          "axes": [],
+          "postscript": [
+            "VTFVictoriannaThin"
+          ],
+          "repo": "velvetyne/Victorianna",
+          "ref": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed"
+        },
+        {
+          "path": "fonts/VictoriannaThint_Web/vtf_victorianna_thin-webfont.ttf",
+          "size": 60032,
+          "sha256": "7467c675bf45eae5ba373e8dc9e24e2148b15bb595635bead910c7943d3fed47",
+          "style": "normal",
+          "weight": 200,
+          "axes": [],
+          "postscript": [
+            "VTFVictoriannaThin"
+          ],
+          "repo": "velvetyne/Victorianna",
+          "ref": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed"
+        },
+        {
+          "path": "fonts/VictoriannaThint_Web/vtf_victorianna_thin_talic-webfont.ttf",
+          "size": 35252,
+          "sha256": "906ebaae587ad90fec788e00812398535ecb7f7e60034da3c85f45272589432c",
+          "style": "italic",
+          "weight": 200,
+          "axes": [],
+          "postscript": [
+            "VTF_VictoriannaThin_italic"
+          ],
+          "repo": "velvetyne/Victorianna",
+          "ref": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed"
+        }
+      ]
+    }
+  ]
+}

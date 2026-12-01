@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "version": "1.2",
+  "source": "league-of-moveable-type",
+  "commit": "e77e0e86aac80bea351edebffa735d9775bcb591",
+  "source_info": {
+    "id": "league-of-moveable-type",
+    "name": "The League of Moveable Type",
+    "homepage": "https://www.theleagueof.org/",
+    "curated": true,
+    "file_urls": [
+      "https://raw.githubusercontent.com/{repo}/{ref}/{path}"
+    ]
+  },
+  "languages": [],
+  "scripts": [
+    {
+      "id": "Latn",
+      "name": "Latin"
+    }
+  ],
+  "samples": {},
+  "families": [
+    {
+      "family": "League Gothic",
+      "source": "league-of-moveable-type",
+      "designer": "The League of Moveable Type",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "ofl/leaguegothic/OFL.txt",
+        "size": 4400,
+        "sha256": "44778c339892f79188c60b7471485dd5af92c59351c7f9629a00fc625c6cae5d",
+        "repo": "google/fonts",
+        "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+      },
+      "repo": "google/fonts",
+      "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "Copyright 2010 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)  This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "reserved_names": [
+        "refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "ofl/leaguegothic/LeagueGothic[wdth].ttf",
+          "size": 65972,
+          "sha256": "3b0e998c9a0034222394ffecdd383e6948259ad037b95555b139a217629ce1d0",
+          "style": "normal",
+          "weight": 400,
+          "axes": [
+            {
+              "tag": "wdth",
+              "min": 75.0,
+              "max": 100.0
+            }
+          ],
+          "postscript": [
+            "LeagueGothic-Regular"
+          ],
+          "instances": [
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wdth": 100.0
+              }
+            }
+          ],
+          "repo": "google/fonts",
+          "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+        }
+      ]
+    },
+    {
+      "family": "League Spartan",
+      "source": "league-of-moveable-type",
+      "designer": "The League of Moveable Type",
+      "categories": [
+        "DISPLAY"
+      ],
+      "subsets": [],
+      "languages": [],
+      "scripts": [
+        "Latn"
+      ],
+      "license": "OFL",
+      "license_file": {
+        "path": "ofl/leaguespartan/OFL.txt",
+        "size": 4402,
+        "sha256": "41c9980cacc325ccd1afa6553bcae038cc6c74fa519aff60bacb99e3854292ce",
+        "repo": "google/fonts",
+        "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+      },
+      "repo": "google/fonts",
+      "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
+      "tags": [
+        "Display"
+      ],
+      "copyright": "Copyright 2020 The League Spartan Project Authors (https://github.com/theleagueof/league-spartan)  This Font Software is licensed under the SIL Open Font License, Version 1.1.",
+      "reserved_names": [
+        "refers to any names specified as such after the"
+      ],
+      "sample_script": "Latn",
+      "files": [
+        {
+          "path": "ofl/leaguespartan/LeagueSpartan[wght].ttf",
+          "size": 95116,
+          "sha256": "2dbb6290b39ab7c48a40b18f74ca59ef48a69a015c3ea0542703f0c6ce51d617",
+          "style": "normal",
+          "weight": 100,
+          "axes": [
+            {
+              "tag": "wght",
+              "min": 100.0,
+              "max": 900.0
+            }
+          ],
+          "postscript": [
+            "LeagueSpartan-Thin"
+          ],
+          "instances": [
+            {
+              "name": "Thin",
+              "coordinates": {
+                "wght": 100.0
+              }
+            },
+            {
+              "name": "ExtraLight",
+              "coordinates": {
+                "wght": 200.0
+              }
+            },
+            {
+              "name": "Light",
+              "coordinates": {
+                "wght": 300.0
+              }
+            },
+            {
+              "name": "Regular",
+              "coordinates": {
+                "wght": 400.0
+              }
+            },
+            {
+              "name": "Medium",
+              "coordinates": {
+                "wght": 500.0
+              }
+            },
+            {
+              "name": "SemiBold",
+              "coordinates": {
+                "wght": 600.0
+              }
+            },
+            {
+              "name": "Bold",
+              "coordinates": {
+                "wght": 700.0
+              }
+            },
+            {
+              "name": "ExtraBold",
+              "coordinates": {
+                "wght": 800.0
+              }
+            },
+            {
+              "name": "Black",
+              "coordinates": {
+                "wght": 900.0
+              }
+            }
+          ],
+          "repo": "google/fonts",
+          "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+        }
+      ]
+    }
+  ]
+}
