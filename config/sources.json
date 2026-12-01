@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {"id": "sil-fonts", "name": "SIL Fonts", "kind": "github_org", "org": "silnrsi", "homepage": "https://software.sil.org/fonts/", "repo_limit": 60},
+    {"id": "league-of-moveable-type", "name": "The League of Moveable Type", "kind": "github_org", "org": "theleagueof", "homepage": "https://www.theleagueof.org/", "repo_limit": 60},
+    {"id": "velvetyne", "name": "Velvetyne Type Foundry", "kind": "github_org", "org": "velvetyne", "homepage": "https://velvetyne.fr/", "repo_limit": 100},
+    {"id": "fontshare", "name": "Fontshare Open Source", "kind": "fontshare", "homepage": "https://fontshare.com/", "repo_limit": 0},
+    {"id": "google-fonts", "name": "Google Fonts", "kind": "craft_index", "homepage": "https://fonts.google.com/", "repo_limit": 0}
+  ]
+}
