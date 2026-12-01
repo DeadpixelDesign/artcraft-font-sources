@@ -10,9 +10,10 @@ Add one or more of these URLs as custom font indexes:
 - `https://deadpixeldesign.github.io/artcraft-font-sources/indexes/league-of-moveable-type.json`
 - `https://deadpixeldesign.github.io/artcraft-font-sources/indexes/velvetyne.json`
 - `https://deadpixeldesign.github.io/artcraft-font-sources/indexes/fontshare.json`
+- `https://deadpixeldesign.github.io/artcraft-font-sources/indexes/google-fonts.json`
 - `https://deadpixeldesign.github.io/artcraft-font-sources/sources.json` (catalog containing all published indexes)
 
-The initial implementation collects SIL, The League of Moveable Type, and Velvetyne fonts from upstream Git repositories. Fontshare's catalog adapter includes only items explicitly marked `sil_ofl`, then requires a verifiable upstream repository with redistributable font files. Fontshare's ITF Free Font License (FFL) fonts are excluded because their license does not permit redistribution. Other open fonts under OFL 1.1, Apache 2.0, and Ubuntu Font Licence 1.0 may be indexed.
+The generator collects SIL and Velvetyne fonts from upstream Git repositories. The League index checks its GitHub foundry repositories and the foundry's compiled families in Google's public font repository. Fontshare's catalog adapter includes only items explicitly marked `sil_ofl`, then requires a verifiable upstream GitHub repository with redistributable font files. Fontshare's ITF Free Font License (FFL) fonts are excluded because their license does not permit redistribution. Google Fonts is included as an additional source. Other open fonts under OFL 1.1, Apache 2.0, and Ubuntu Font Licence 1.0 may be indexed.
 
 ## License checks
 
