@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "league-of-moveable-type",
-  "commit": "e77e0e86aac80bea351edebffa735d9775bcb591",
+  "commit": "501aef2c3734d84df983b1eb30f5017ddd5c3586",
   "source_info": {
     "id": "league-of-moveable-type",
     "name": "The League of Moveable Type",
@@ -39,10 +39,10 @@
         "size": 4400,
         "sha256": "44778c339892f79188c60b7471485dd5af92c59351c7f9629a00fc625c6cae5d",
         "repo": "google/fonts",
-        "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+        "ref": "4662aa00aa3cbe69de11428b65ead922c2ab9683"
       },
       "repo": "google/fonts",
-      "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
+      "ref": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
       "tags": [
         "Display"
       ],
@@ -77,7 +77,7 @@
             }
           ],
           "repo": "google/fonts",
-          "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+          "ref": "4662aa00aa3cbe69de11428b65ead922c2ab9683"
         }
       ]
     },
@@ -99,10 +99,10 @@
         "size": 4402,
         "sha256": "41c9980cacc325ccd1afa6553bcae038cc6c74fa519aff60bacb99e3854292ce",
         "repo": "google/fonts",
-        "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+        "ref": "4662aa00aa3cbe69de11428b65ead922c2ab9683"
       },
       "repo": "google/fonts",
-      "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
+      "ref": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
       "tags": [
         "Display"
       ],
@@ -185,7 +185,7 @@
             }
           ],
           "repo": "google/fonts",
-          "ref": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
+          "ref": "4662aa00aa3cbe69de11428b65ead922c2ab9683"
         }
       ]
     }

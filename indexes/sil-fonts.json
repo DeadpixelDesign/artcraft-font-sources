@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "1.2",
   "source": "sil-fonts",
-  "commit": "c770ecb93da362259853c5b8ef65f797df80b021",
+  "commit": "df0437be0cb8c262887cd31b3761ae9ca90acc7b",
   "source_info": {
     "id": "sil-fonts",
     "name": "SIL Fonts",
@@ -88,7 +88,7 @@
             "AbyssinicaSIL-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/AbyssinicaSIL-Regular.ttf",
@@ -213,7 +213,7 @@
             "Akatab-Black"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/akatab/Akatab-Bold.ttf",
@@ -226,7 +226,7 @@
             "Akatab-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/akatab/Akatab-ExtraBold.ttf",
@@ -239,7 +239,7 @@
             "Akatab-ExtraBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/akatab/Akatab-Medium.ttf",
@@ -252,7 +252,7 @@
             "Akatab-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/akatab/Akatab-Regular.ttf",
@@ -265,7 +265,7 @@
             "Akatab-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/akatab/Akatab-SemiBold.ttf",
@@ -278,7 +278,7 @@
             "Akatab-SemiBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/Akatab-Black.ttf",
@@ -511,7 +511,7 @@
             "Alkalami-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/Alkalami-Regular.ttf",
@@ -622,10 +622,10 @@
         "size": 4407,
         "sha256": "ad7ddeb95bb5a7254938ab85336d8f8dc989ca95f2487f94e376fa60f33eae78",
         "repo": "silnrsi/font-andika",
-        "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+        "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
       },
       "repo": "silnrsi/font-andika",
-      "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca",
+      "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5",
       "tags": [
         "Display"
       ],
@@ -647,7 +647,7 @@
             "Andika-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-BoldItalic.ttf",
@@ -660,7 +660,7 @@
             "Andika-BoldItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-Italic.ttf",
@@ -673,7 +673,7 @@
             "Andika-Italic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-Medium.ttf",
@@ -686,7 +686,7 @@
             "Andika-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-MediumItalic.ttf",
@@ -699,7 +699,7 @@
             "Andika-MediumItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-Regular.ttf",
@@ -712,7 +712,7 @@
             "Andika"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-SemiBold.ttf",
@@ -725,7 +725,7 @@
             "Andika-SemiBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andika/Andika-SemiBoldItalic.ttf",
@@ -738,7 +738,7 @@
             "Andika-SemiBoldItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/v5/Andika-Regular.ttf",
@@ -751,7 +751,7 @@
             "Andika"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6101/Andika-Bold.ttf",
@@ -764,7 +764,7 @@
             "Andika-Bold"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6101/Andika-BoldItalic.ttf",
@@ -777,7 +777,7 @@
             "Andika-BoldItalic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6101/Andika-Italic.ttf",
@@ -790,7 +790,7 @@
             "Andika-Italic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6101/Andika-Regular.ttf",
@@ -803,7 +803,7 @@
             "Andika"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6200/Andika-Bold.ttf",
@@ -816,7 +816,7 @@
             "Andika-Bold"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6200/Andika-BoldItalic.ttf",
@@ -829,7 +829,7 @@
             "Andika-BoldItalic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6200/Andika-Italic.ttf",
@@ -842,7 +842,7 @@
             "Andika-Italic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v6200/Andika-Regular.ttf",
@@ -855,7 +855,7 @@
             "Andika"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-Bold.ttf",
@@ -868,7 +868,7 @@
             "Andika-Bold"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-BoldItalic.ttf",
@@ -881,7 +881,7 @@
             "Andika-BoldItalic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-Italic.ttf",
@@ -894,7 +894,7 @@
             "Andika-Italic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-Medium.ttf",
@@ -907,7 +907,7 @@
             "Andika-Medium"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-MediumItalic.ttf",
@@ -920,7 +920,7 @@
             "Andika-MediumItalic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-Regular.ttf",
@@ -933,7 +933,7 @@
             "Andika"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-SemiBold.ttf",
@@ -946,7 +946,7 @@
             "Andika-SemiBold"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         },
         {
           "path": "references/v7000/Andika-SemiBoldItalic.ttf",
@@ -959,7 +959,7 @@
             "Andika-SemiBoldItalic"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         }
       ]
     },
@@ -981,10 +981,10 @@
         "size": 4407,
         "sha256": "ad7ddeb95bb5a7254938ab85336d8f8dc989ca95f2487f94e376fa60f33eae78",
         "repo": "silnrsi/font-andika",
-        "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+        "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
       },
       "repo": "silnrsi/font-andika",
-      "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca",
+      "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5",
       "tags": [
         "Display"
       ],
@@ -1006,7 +1006,7 @@
             "AndikaAfr-Regular"
           ],
           "repo": "silnrsi/font-andika",
-          "ref": "c5b04feb38791ff3ea8944fcf807add2876283ca"
+          "ref": "72e36910be4ea32da201377124a8ebe7ae7345f5"
         }
       ]
     },
@@ -1116,10 +1116,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -1142,7 +1142,7 @@
             "AndikaSix-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andikasix/AndikaSix-BoldItalic.ttf",
@@ -1155,7 +1155,7 @@
             "AndikaSix-BoldItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andikasix/AndikaSix-Italic.ttf",
@@ -1168,7 +1168,7 @@
             "AndikaSix-Italic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/andikasix/AndikaSix-Regular.ttf",
@@ -1181,7 +1181,7 @@
             "AndikaSix-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
@@ -1204,10 +1204,10 @@
         "size": 4418,
         "sha256": "c1b164fa245c6774348c24ff36feafb02423ce0c6e03c386c7728cdcf19315c6",
         "repo": "silnrsi/font-annapurna",
-        "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+        "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
       },
       "repo": "silnrsi/font-annapurna",
-      "ref": "c00353b697e25a66af051f8eb1aa360a017f8358",
+      "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb",
       "tags": [
         "Display"
       ],
@@ -1220,8 +1220,8 @@
       "files": [
         {
           "path": "fonts/sil/annapurnasil/AnnapurnaSIL-Bold.ttf",
-          "size": 317072,
-          "sha256": "9bcaf7c93e3b4702f8b5d298e1fc7c6a6964b9c8429c75684d09b5e812688d03",
+          "size": 321500,
+          "sha256": "c254242bf06ebc7aaf3779febb3a8f1bc5dc7e8a8f0011d158b460af0cb5784f",
           "style": "normal",
           "weight": 700,
           "axes": [],
@@ -1229,12 +1229,12 @@
             "AnnapurnaSIL-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/annapurnasil/AnnapurnaSIL-Medium.ttf",
-          "size": 323012,
-          "sha256": "02a0161ea9adac33bde757356328be4cf66b4cfd36007d8dcd25c0be29783640",
+          "size": 327632,
+          "sha256": "8ea5394bba12f8bdd070ced6410ce6390cfbda0330ddbee84fe979a816c9aab0",
           "style": "normal",
           "weight": 500,
           "axes": [],
@@ -1242,12 +1242,12 @@
             "AnnapurnaSIL-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/annapurnasil/AnnapurnaSIL-Regular.ttf",
-          "size": 331176,
-          "sha256": "a2bba202f3955d6b17318d37d5db3f200ed27773938872e7ed8739df83670977",
+          "size": 335264,
+          "sha256": "ed3c0b3893b95c1812ceea4cb0485115b67e773b71233956a158071fcddacbf1",
           "style": "normal",
           "weight": 400,
           "axes": [],
@@ -1255,12 +1255,12 @@
             "AnnapurnaSIL-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/annapurnasil/AnnapurnaSIL-SemiBold.ttf",
-          "size": 320320,
-          "sha256": "f2ee746388cfaf751e0be8acda30bd447325a50762e908f9e0bd50ab58b6940f",
+          "size": 324696,
+          "sha256": "161b9d2716fae4c8fc62aac4ac27884e420787532b80eaa571a257c7a886929d",
           "style": "normal",
           "weight": 600,
           "axes": [],
@@ -1268,7 +1268,7 @@
             "AnnapurnaSIL-SemiBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/v3000/AnnapurnaSIL-Bold.ttf",
@@ -1281,7 +1281,7 @@
             "AnnapurnaSIL-Bold"
           ],
           "repo": "silnrsi/font-annapurna",
-          "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+          "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
         },
         {
           "path": "references/v3000/AnnapurnaSIL-Medium.ttf",
@@ -1294,7 +1294,7 @@
             "AnnapurnaSIL-Medium"
           ],
           "repo": "silnrsi/font-annapurna",
-          "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+          "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
         },
         {
           "path": "references/v3000/AnnapurnaSIL-Regular.ttf",
@@ -1307,7 +1307,7 @@
             "AnnapurnaSIL-Regular"
           ],
           "repo": "silnrsi/font-annapurna",
-          "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+          "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
         },
         {
           "path": "references/v3000/AnnapurnaSIL-SemiBold.ttf",
@@ -1320,7 +1320,7 @@
             "AnnapurnaSIL-SemiBold"
           ],
           "repo": "silnrsi/font-annapurna",
-          "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+          "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
         },
         {
           "path": "source/archive/FontLab-VOLT build/source/AnnapurnaSIL-Bold_source.ttf",
@@ -1333,7 +1333,7 @@
             "AnnapurnaSIL-Bold"
           ],
           "repo": "silnrsi/font-annapurna",
-          "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+          "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
         },
         {
           "path": "source/archive/FontLab-VOLT build/source/AnnapurnaSIL-Regular_source.ttf",
@@ -1346,7 +1346,7 @@
             "AnnapurnaSIL"
           ],
           "repo": "silnrsi/font-annapurna",
-          "ref": "c00353b697e25a66af051f8eb1aa360a017f8358"
+          "ref": "6416d707b1026a8f32682c5b162585f7b2c7c1eb"
         }
       ]
     },
@@ -1369,10 +1369,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -1386,8 +1386,8 @@
       "files": [
         {
           "path": "fonts/sil/annapurnasilnepal/AnnapurnaSILNepal-Bold.ttf",
-          "size": 319680,
-          "sha256": "33f76c8097dafcac43e3b1f8c62f97377e7cb0d7c8d7f66eb0acc0f017c2160f",
+          "size": 324420,
+          "sha256": "020e8c0c1b3aa01cb817f52f268dfa86a5d9fb3d196e039c68a0c952c62094a6",
           "style": "normal",
           "weight": 700,
           "axes": [],
@@ -1395,12 +1395,12 @@
             "AnnapurnaSILNepal-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/annapurnasilnepal/AnnapurnaSILNepal-Medium.ttf",
-          "size": 325580,
-          "sha256": "b14a221352b9a738e2df0bc0ff33af410739fb1aaf809d2e9ae4647ade6c4889",
+          "size": 330516,
+          "sha256": "ab11fea2b5f118d4eed06fa54993f3c7c0b0145246a7464bce1822078d3791e8",
           "style": "normal",
           "weight": 500,
           "axes": [],
@@ -1408,12 +1408,12 @@
             "AnnapurnaSILNepal-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/annapurnasilnepal/AnnapurnaSILNepal-Regular.ttf",
-          "size": 333744,
-          "sha256": "7284c841466450cc9f5113cf8ae01e908f4f5fc5eb0ca7f1b9b9327285fd7139",
+          "size": 338148,
+          "sha256": "93a3466061d3b50bae76c81b624f8a6ed78fbde62e28b3b199a7ad2ffb25643c",
           "style": "normal",
           "weight": 400,
           "axes": [],
@@ -1421,12 +1421,12 @@
             "AnnapurnaSILNepal-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/annapurnasilnepal/AnnapurnaSILNepal-SemiBold.ttf",
-          "size": 322884,
-          "sha256": "aa5dcc296790d8a3d783eaca1504d4062674a625a9e3fac19a7cf5de70d654bb",
+          "size": 327576,
+          "sha256": "4c75221241c550b4495a9e0332a9e4e18cc7df3adadedc80184c463b4fe25d71",
           "style": "normal",
           "weight": 600,
           "axes": [],
@@ -1434,7 +1434,7 @@
             "AnnapurnaSILNepal-SemiBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
@@ -1495,7 +1495,7 @@
             "AwamiNastaliq-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/awaminastaliq/AwamiNastaliq-ExtraBold.ttf",
@@ -1508,7 +1508,7 @@
             "AwamiNastaliq-ExtraBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/awaminastaliq/AwamiNastaliq-Medium.ttf",
@@ -1521,7 +1521,7 @@
             "AwamiNastaliq-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/awaminastaliq/AwamiNastaliq-Regular.ttf",
@@ -1534,7 +1534,7 @@
             "AwamiNastaliq-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/awaminastaliq/AwamiNastaliq-SemiBold.ttf",
@@ -1547,7 +1547,7 @@
             "AwamiNastaliq-SemiBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/AwamiNastaliq-Bold.ttf",
@@ -1747,10 +1747,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -1773,7 +1773,7 @@
             "Badami-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/badami/Badami-BoldItalic.ttf",
@@ -1786,7 +1786,7 @@
             "Badami-BoldItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/badami/Badami-Italic.ttf",
@@ -1799,7 +1799,7 @@
             "Badami-Italic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/badami/Badami-Regular.ttf",
@@ -1812,7 +1812,7 @@
             "Badami-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
@@ -1834,10 +1834,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -1860,7 +1860,7 @@
             "Bailey-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/bailey/Bailey-Regular.ttf",
@@ -1873,7 +1873,7 @@
             "Bailey-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
@@ -1919,7 +1919,7 @@
             "BJCree-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/bjcree/BJCree-Medium.ttf",
@@ -1932,7 +1932,7 @@
             "BJCree-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/bjcree/BJCree-Regular.ttf",
@@ -1945,7 +1945,7 @@
             "BJCree-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/sil/bjcree/BJCree-SemiBold.ttf",
@@ -1958,7 +1958,7 @@
             "BJCree-SemiBold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "references/BJCree-Bold.ttf",
@@ -3366,10 +3366,10 @@
         "size": 4411,
         "sha256": "9cfa3a9371901b7b50b468cd0316e4c3cf602b890a7f05ccf175185ff4544b9b",
         "repo": "silnrsi/font-ttf",
-        "ref": "e858c58c98f9ab4609795cc178c85658ccda031f"
+        "ref": "70d7ea276794e1b647be8685193bd790fab8faa4"
       },
       "repo": "silnrsi/font-ttf",
-      "ref": "e858c58c98f9ab4609795cc178c85658ccda031f",
+      "ref": "70d7ea276794e1b647be8685193bd790fab8faa4",
       "tags": [
         "Display"
       ],
@@ -3443,7 +3443,7 @@
             "FontUtilsTest"
           ],
           "repo": "silnrsi/font-ttf",
-          "ref": "e858c58c98f9ab4609795cc178c85658ccda031f"
+          "ref": "70d7ea276794e1b647be8685193bd790fab8faa4"
         },
         {
           "path": "t/testfont.ttf",
@@ -4153,10 +4153,10 @@
         "size": 4674,
         "sha256": "44187e13e67380d6795b20c4c420b5b27a16e6ef80eadbb10a016666a8fb1131",
         "repo": "silnrsi/font-harmattan",
-        "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+        "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
       },
       "repo": "silnrsi/font-harmattan",
-      "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9",
+      "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619",
       "tags": [
         "Display"
       ],
@@ -4177,7 +4177,7 @@
             "Harmattan-Bold"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/Harmattan-Medium.ttf",
@@ -4190,7 +4190,7 @@
             "Harmattan-Medium"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/Harmattan-Regular.ttf",
@@ -4203,7 +4203,7 @@
             "Harmattan-Regular"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/Harmattan-SemiBold.ttf",
@@ -4216,7 +4216,7 @@
             "Harmattan-SemiBold"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/v1.001/Harmattan-Regular.ttf",
@@ -4229,7 +4229,7 @@
             "Harmattan-Regular"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/v2.000/Harmattan-Bold.ttf",
@@ -4242,7 +4242,7 @@
             "Harmattan-Bold"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/v2.000/Harmattan-Regular.ttf",
@@ -4255,7 +4255,7 @@
             "Harmattan-Regular"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/v4.000/Harmattan-Regular.ttf",
@@ -4268,7 +4268,7 @@
             "Harmattan-Regular"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/v4.300/Harmattan-Regular.ttf",
@@ -4281,7 +4281,7 @@
             "Harmattan-Regular"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         },
         {
           "path": "references/v4.400/Harmattan-Regular.ttf",
@@ -4294,7 +4294,7 @@
             "Harmattan-Regular"
           ],
           "repo": "silnrsi/font-harmattan",
-          "ref": "dba1295ecb7ed0f87af16955b829be15c23bdaf9"
+          "ref": "9ad7fbad2e2616e260c7c49c2f9ed311d977a619"
         }
       ]
     },
@@ -4983,10 +4983,10 @@
         "size": 4506,
         "sha256": "7e0d32959603a757a3e06a2e43652eb08496f8963f42955713d5fdc595718f09",
         "repo": "silnrsi/font-lateef",
-        "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+        "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
       },
       "repo": "silnrsi/font-lateef",
-      "ref": "3b3a0a4520631665718294e7f37f65b30b66028f",
+      "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf",
       "tags": [
         "Display"
       ],
@@ -5008,7 +5008,7 @@
             "Lateef-Bold"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/Lateef-ExtraBold.ttf",
@@ -5021,7 +5021,7 @@
             "Lateef-ExtraBold"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/Lateef-ExtraLight.ttf",
@@ -5034,7 +5034,7 @@
             "Lateef-ExtraLight"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/Lateef-Light.ttf",
@@ -5047,7 +5047,7 @@
             "Lateef-Light"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/Lateef-Medium.ttf",
@@ -5060,7 +5060,7 @@
             "Lateef-Medium"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/Lateef-Regular.ttf",
@@ -5073,7 +5073,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/Lateef-SemiBold.ttf",
@@ -5086,7 +5086,7 @@
             "Lateef-SemiBold"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v1.001/LateefRegOT.ttf",
@@ -5099,7 +5099,7 @@
             "Lateef"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v2.000/Lateef-Regular.ttf",
@@ -5112,7 +5112,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v4.000/Lateef-Regular.ttf",
@@ -5125,7 +5125,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v4.100/Lateef-Regular.ttf",
@@ -5138,7 +5138,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v4.200/Lateef-Regular.ttf",
@@ -5151,7 +5151,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v4.300/Lateef-Regular.ttf",
@@ -5164,7 +5164,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "references/v4.400/Lateef-Regular.ttf",
@@ -5177,7 +5177,7 @@
             "Lateef-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         },
         {
           "path": "source/archive/LateefReg.ttf",
@@ -5190,7 +5190,7 @@
             "Lateef"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         }
       ]
     },
@@ -5213,10 +5213,10 @@
         "size": 4506,
         "sha256": "7e0d32959603a757a3e06a2e43652eb08496f8963f42955713d5fdc595718f09",
         "repo": "silnrsi/font-lateef",
-        "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+        "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
       },
       "repo": "silnrsi/font-lateef",
-      "ref": "3b3a0a4520631665718294e7f37f65b30b66028f",
+      "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf",
       "tags": [
         "Display"
       ],
@@ -5238,7 +5238,7 @@
             "LateefGR-Regular"
           ],
           "repo": "silnrsi/font-lateef",
-          "ref": "3b3a0a4520631665718294e7f37f65b30b66028f"
+          "ref": "6a5807de8f36718a076aa7e9dca8f25530e99ccf"
         }
       ]
     },
@@ -5803,10 +5803,10 @@
         "size": 4461,
         "sha256": "2ba71f27fb764fba9ce0b241ce190af1ba24c42acaab3d99277684f5b7694031",
         "repo": "silnrsi/font-nuosu",
-        "ref": "76ff428b8d0b44de4113f425eeb54ff2c7fdbf1e"
+        "ref": "342df3c1a4285dc6a2ca45157d59fe19b812c770"
       },
       "repo": "silnrsi/font-nuosu",
-      "ref": "76ff428b8d0b44de4113f425eeb54ff2c7fdbf1e",
+      "ref": "342df3c1a4285dc6a2ca45157d59fe19b812c770",
       "tags": [
         "Display"
       ],
@@ -5828,7 +5828,7 @@
             "NuosuSIL-Regular"
           ],
           "repo": "silnrsi/font-nuosu",
-          "ref": "76ff428b8d0b44de4113f425eeb54ff2c7fdbf1e"
+          "ref": "342df3c1a4285dc6a2ca45157d59fe19b812c770"
         },
         {
           "path": "source/archive/font-source/NuosuSIL.ttf",
@@ -5841,7 +5841,7 @@
             "NuosuSIL"
           ],
           "repo": "silnrsi/font-nuosu",
-          "ref": "76ff428b8d0b44de4113f425eeb54ff2c7fdbf1e"
+          "ref": "342df3c1a4285dc6a2ca45157d59fe19b812c770"
         },
         {
           "path": "source/archive/NuosuSIL.ttf",
@@ -5854,7 +5854,7 @@
             "NuosuSIL"
           ],
           "repo": "silnrsi/font-nuosu",
-          "ref": "76ff428b8d0b44de4113f425eeb54ff2c7fdbf1e"
+          "ref": "342df3c1a4285dc6a2ca45157d59fe19b812c770"
         }
       ]
     },
@@ -6252,10 +6252,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -6278,7 +6278,7 @@
             "Saysettha-Black"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackCondensed.ttf",
@@ -6291,7 +6291,7 @@
             "Saysettha-BlackCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackCondIta.ttf",
@@ -6304,7 +6304,7 @@
             "Saysettha-BlackCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackExpanded.ttf",
@@ -6317,7 +6317,7 @@
             "Saysettha-BlackExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackExpandedItalic.ttf",
@@ -6330,7 +6330,7 @@
             "Saysettha-BlackExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackExtExpIta.ttf",
@@ -6343,7 +6343,7 @@
             "Saysettha-BlackExtExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackExtraExpanded.ttf",
@@ -6356,7 +6356,7 @@
             "Saysettha-BlackExtraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackItalic.ttf",
@@ -6369,7 +6369,7 @@
             "Saysettha-BlackItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackUltExpIta.ttf",
@@ -6382,7 +6382,7 @@
             "Saysettha-BlackUltExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackUltraCondensed.ttf",
@@ -6395,7 +6395,7 @@
             "Saysettha-BlackUltraCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackUltraCondIta.ttf",
@@ -6408,7 +6408,7 @@
             "Saysettha-BlackUltraCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BlackUltraExpanded.ttf",
@@ -6421,7 +6421,7 @@
             "Saysettha-BlackUltraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Bold.ttf",
@@ -6434,7 +6434,7 @@
             "Saysettha-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldCondensed.ttf",
@@ -6447,7 +6447,7 @@
             "Saysettha-BoldCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldCondensedItalic.ttf",
@@ -6460,7 +6460,7 @@
             "Saysettha-BoldCondensedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldExpanded.ttf",
@@ -6473,7 +6473,7 @@
             "Saysettha-BoldExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldExpandedItalic.ttf",
@@ -6486,7 +6486,7 @@
             "Saysettha-BoldExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldExtExpIta.ttf",
@@ -6499,7 +6499,7 @@
             "Saysettha-BoldExtExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldExtraExpanded.ttf",
@@ -6512,7 +6512,7 @@
             "Saysettha-BoldExtraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldItalic.ttf",
@@ -6525,7 +6525,7 @@
             "Saysettha-BoldItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldUltExpIta.ttf",
@@ -6538,7 +6538,7 @@
             "Saysettha-BoldUltExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldUltraCondensed.ttf",
@@ -6551,7 +6551,7 @@
             "Saysettha-BoldUltraCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldUltraCondIta.ttf",
@@ -6564,7 +6564,7 @@
             "Saysettha-BoldUltraCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-BoldUltraExpanded.ttf",
@@ -6577,7 +6577,7 @@
             "Saysettha-BoldUltraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Condensed.ttf",
@@ -6590,7 +6590,7 @@
             "Saysettha-Condensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-CondensedItalic.ttf",
@@ -6603,7 +6603,7 @@
             "Saysettha-CondensedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Expanded.ttf",
@@ -6616,7 +6616,7 @@
             "Saysettha-Expanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ExpandedItalic.ttf",
@@ -6629,7 +6629,7 @@
             "Saysettha-ExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ExtraExpanded.ttf",
@@ -6642,7 +6642,7 @@
             "Saysettha-ExtraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ExtraExpandedItalic.ttf",
@@ -6655,7 +6655,7 @@
             "Saysettha-ExtraExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Italic.ttf",
@@ -6668,7 +6668,7 @@
             "Saysettha-Italic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Light.ttf",
@@ -6681,7 +6681,7 @@
             "Saysettha-Light"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightCondensed.ttf",
@@ -6694,7 +6694,7 @@
             "Saysettha-LightCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightCondIta.ttf",
@@ -6707,7 +6707,7 @@
             "Saysettha-LightCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightExpanded.ttf",
@@ -6720,7 +6720,7 @@
             "Saysettha-LightExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightExpandedItalic.ttf",
@@ -6733,7 +6733,7 @@
             "Saysettha-LightExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightExtExpIta.ttf",
@@ -6746,7 +6746,7 @@
             "Saysettha-LightExtExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightExtraExpanded.ttf",
@@ -6759,7 +6759,7 @@
             "Saysettha-LightExtraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightItalic.ttf",
@@ -6772,7 +6772,7 @@
             "Saysettha-LightItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightUltExpIta.ttf",
@@ -6785,7 +6785,7 @@
             "Saysettha-LightUltExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightUltraCondensed.ttf",
@@ -6798,7 +6798,7 @@
             "Saysettha-LightUltraCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightUltraCondIta.ttf",
@@ -6811,7 +6811,7 @@
             "Saysettha-LightUltraCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-LightUltraExpanded.ttf",
@@ -6824,7 +6824,7 @@
             "Saysettha-LightUltraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MedCondIta.ttf",
@@ -6837,7 +6837,7 @@
             "Saysettha-MedCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MedExpIta.ttf",
@@ -6850,7 +6850,7 @@
             "Saysettha-MedExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MedExtExpIta.ttf",
@@ -6863,7 +6863,7 @@
             "Saysettha-MedExtExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Medium.ttf",
@@ -6876,7 +6876,7 @@
             "Saysettha-Medium"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumCondensed.ttf",
@@ -6889,7 +6889,7 @@
             "Saysettha-MediumCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumExpanded.ttf",
@@ -6902,7 +6902,7 @@
             "Saysettha-MediumExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumExtraExpanded.ttf",
@@ -6915,7 +6915,7 @@
             "Saysettha-MediumExtraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumItalic.ttf",
@@ -6928,7 +6928,7 @@
             "Saysettha-MediumItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumUltraCond.ttf",
@@ -6941,7 +6941,7 @@
             "Saysettha-MediumUltraCond"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumUltraCondIta.ttf",
@@ -6954,7 +6954,7 @@
             "Saysettha-MediumUltraCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MediumUltraExpanded.ttf",
@@ -6967,7 +6967,7 @@
             "Saysettha-MediumUltraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-MedUltExpIta.ttf",
@@ -6980,7 +6980,7 @@
             "Saysettha-MedUltExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Regular.ttf",
@@ -6993,7 +6993,7 @@
             "Saysettha-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-Thin.ttf",
@@ -7006,7 +7006,7 @@
             "Saysettha-Thin"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinCondensed.ttf",
@@ -7019,7 +7019,7 @@
             "Saysettha-ThinCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinCondensedItalic.ttf",
@@ -7032,7 +7032,7 @@
             "Saysettha-ThinCondensedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinExpanded.ttf",
@@ -7045,7 +7045,7 @@
             "Saysettha-ThinExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinExpandedItalic.ttf",
@@ -7058,7 +7058,7 @@
             "Saysettha-ThinExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinExtExpIta.ttf",
@@ -7071,7 +7071,7 @@
             "Saysettha-ThinExtExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinExtraExpanded.ttf",
@@ -7084,7 +7084,7 @@
             "Saysettha-ThinExtraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinItalic.ttf",
@@ -7097,7 +7097,7 @@
             "Saysettha-ThinItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinUltExpIta.ttf",
@@ -7110,7 +7110,7 @@
             "Saysettha-ThinUltExpIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinUltraCondensed.ttf",
@@ -7123,7 +7123,7 @@
             "Saysettha-ThinUltraCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinUltraCondIta.ttf",
@@ -7136,7 +7136,7 @@
             "Saysettha-ThinUltraCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-ThinUltraExpanded.ttf",
@@ -7149,7 +7149,7 @@
             "Saysettha-ThinUltraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-UltraCondensed.ttf",
@@ -7162,7 +7162,7 @@
             "Saysettha-UltraCondensed"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-UltraCondIta.ttf",
@@ -7175,7 +7175,7 @@
             "Saysettha-UltraCondIta"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-UltraExpanded.ttf",
@@ -7188,7 +7188,7 @@
             "Saysettha-UltraExpanded"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/saysettha/Saysettha-UltraExpandedItalic.ttf",
@@ -7201,7 +7201,7 @@
             "Saysettha-UltraExpandedItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
@@ -7561,10 +7561,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -7587,7 +7587,7 @@
             "Surma-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
@@ -7874,10 +7874,10 @@
         "size": 4999,
         "sha256": "4a80e69d16160daba31efcec575895dd6f8251b3e5e86a9d176860a47713ec20",
         "repo": "silnrsi/fonts",
-        "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+        "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
       },
       "repo": "silnrsi/fonts",
-      "ref": "1d947c300c1936956c9443fb8b44713defda239d",
+      "ref": "5a8982dae37a300eef2670b0023e810b0810d317",
       "tags": [
         "Display"
       ],
@@ -7900,7 +7900,7 @@
             "ThiruValluvar-Bold"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/thiruvalluvar/ThiruValluvar-BoldItalic.ttf",
@@ -7913,7 +7913,7 @@
             "ThiruValluvar-BoldItalic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/thiruvalluvar/ThiruValluvar-Italic.ttf",
@@ -7926,7 +7926,7 @@
             "ThiruValluvar-Italic"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         },
         {
           "path": "fonts/other/thiruvalluvar/ThiruValluvar-Regular.ttf",
@@ -7939,7 +7939,7 @@
             "ThiruValluvar-Regular"
           ],
           "repo": "silnrsi/fonts",
-          "ref": "1d947c300c1936956c9443fb8b44713defda239d"
+          "ref": "5a8982dae37a300eef2670b0023e810b0810d317"
         }
       ]
     },
